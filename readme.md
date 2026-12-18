@@ -341,6 +341,8 @@ Educational use. Modify and distribute freely.
 Created as a Computer Networking course project.
 By - Hrushi Bhanvadiya and Harsh Halani
 
+[Try changing local preference](https://www.hrushi.tech/work/bgp-playground/) and watch which route wins.
+
 ---
 
 **Questions or issues?** Check the example scenarios first, then verify your JSON configuration matches the API specification.
